@@ -1,0 +1,32 @@
+.leaflet-container {
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Fix for Leaflet marker icon */
+.leaflet-marker-icon {
+    filter: hue-rotate(120deg); /* Makes the marker green */
+}
+
+/* Custom form styles */
+.form-container {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .flex {
+        flex-direction: column;
+    }
+    
+    .w-1/2 {
+        width: 100%;
+    }
+    
+    .leaflet-container {
+        height: 50vh;
+    }
+} 
